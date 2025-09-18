@@ -1,0 +1,5 @@
+qa_task:
+  description: >
+    Answer user questions by choosing the best tool for user's query {query}.
+  expected_output: >
+    Answer user questions by choosing the best tool for user's query {query}.
